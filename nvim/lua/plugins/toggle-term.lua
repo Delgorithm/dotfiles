@@ -8,6 +8,6 @@ return {
 		},
 	},
 	keys = {
-		{ "`", "<cmd>ToggleTerm<cr>", desc = "Toggle terminal", mode = { "n", "t" } },
+		{ "`", "<cmd>ToggleTerm<cr>", desc = "Toggle Terminal", mode = { "n", "t" } },
 	},
 }

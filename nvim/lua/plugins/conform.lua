@@ -1,4 +1,7 @@
 return {
 	"stevearc/conform.nvim",
-	opts = {},
+	opts = {
+		lua = { "stylua" },
+		javascript = { "prettierd", "prettier", stop_after_first = true },
+	},
 }

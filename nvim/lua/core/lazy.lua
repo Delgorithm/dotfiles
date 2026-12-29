@@ -12,7 +12,6 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
 		os.exit(1)
 	end
 end
-
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
@@ -21,8 +20,5 @@ require("lazy").setup({
 	},
 	install = { colorscheme = { "habamax" } },
 	checker = { enabled = true },
-	change_detection = {
-		enabled = false,
-		notify = false,
-	},
+	change_detection = { notify = false },
 })
