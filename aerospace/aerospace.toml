@@ -81,7 +81,6 @@ automatically-unhide-macos-hidden-apps = true
     if.app-id = 'com.apple.iphonesimulator'
     run = 'layout tiling'
 
-
 [mode.main.binding]
 
     # All possible keys:
