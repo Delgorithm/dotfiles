@@ -12,10 +12,11 @@ font-family = "Lekton Nerd Front Propo"
 
 # [cursor]
 cursor-style = block 
+cursor-color = #d65d0e
 cursor-style-blink = true
-cursor-invert-fg-bg
 shell-integration-features = no-cursor
 
 # [Background]
-background-opacity = 0.6
-background-blur = true
+background = #282828
+# background-opacity = 0.6
+# background-blur = true
