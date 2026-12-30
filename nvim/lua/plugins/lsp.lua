@@ -6,6 +6,6 @@ return {
 			capabilities = require("blink.cmp").get_lsp_capabilities(),
 		})
 
-		vim.lsp.enable({ "lua_ls", "astro", "elixirls", "eslint", "html", "tailwindcss", "tsc", "css_variables" })
+		vim.lsp.enable({ "lua_ls", "astro", "elixirls", "eslint", "html", "tailwindcss", "tsc", "css_variables", "nixd" })
 	end,
 }
